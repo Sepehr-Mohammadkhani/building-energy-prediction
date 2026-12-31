@@ -59,5 +59,5 @@ python make\_submission.py
 
 ## Credits
 
-This was originally a two-person project, done with a teammate in the INMAS program. The code here was later reworked with AI help. The data comes from the [WiDS Datathon 2022](https://www.kaggle.com/competitions/widsdatathon2022) and is not included here.
+This was originally a team project in the INMAS program. The code here was later reworked with AI help. The data comes from the [WiDS Datathon 2022](https://www.kaggle.com/competitions/widsdatathon2022) and is not included here.
 
