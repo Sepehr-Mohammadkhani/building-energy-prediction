@@ -1,10 +1,10 @@
 # Predicting building energy use (WiDS Datathon 2022 data)
 
-We predict a building's annual energy use per square foot (`site\_eui`) from its characteristics and local weather. The data has 75,757 labelled building-year records across six years.
+We predict a building's annual energy use per square foot (`site_eui`) from its characteristics and local weather. The data has 75,757 labelled building-year records across six years.
 
 **Result:** XGBoost reaches an RMSE of 43.4 on a held-out year, against 57.2 for predicting the mean. Adding each building's own past energy use lowers it to 37.4, more than any change of model did.
 
-!\[RMSE by model on the held-out year](figures/model\_comparison.png)
+![RMSE by model on the held-out year](figures/model_comparison.png)
 
 ## Why we hold out a whole year
 
@@ -44,18 +44,18 @@ Download the data as described in [`data/README.md`](data/README.md), then:
 
 ```
 pip install -r requirements.txt
-python run\_all.py
-python make\_submission.py
+python run_all.py
+python make_submission.py
 ```
 
-`run\_all.py` takes about 30 seconds. `make\_submission.py` trains on all six years and writes a Kaggle submission file for year 7.
+`run_all.py` takes about 30 seconds. `make_submission.py` trains on all six years and writes a Kaggle submission file for year 7.
 
 |File|Contents|
 |-|-|
 |`features.py`|Base features, past energy use and temperature indices|
 |`models.py`|The models and their preprocessing|
-|`run\_all.py`|Rebuilds `results/` and `figures/`|
-|`make\_submission.py`|Predictions for the Kaggle test set|
+|`run_all.py`|Rebuilds `results/` and `figures/`|
+|`make_submission.py`|Predictions for the Kaggle test set|
 
 ## Credits
 
