@@ -1,0 +1,1 @@
+Download `train.csv` and `test.csv` from the [WiDS Datathon 2022 page on Kaggle](https://www.kaggle.com/competitions/widsdatathon2022/data) and put them in this folder. You need a Kaggle account and must accept the competition rules.

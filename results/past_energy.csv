@@ -1,0 +1,4 @@
+measure,value
+share of held-out rows with a match,0.791
+RMSE with a match,25.778
+RMSE without a match,64.507

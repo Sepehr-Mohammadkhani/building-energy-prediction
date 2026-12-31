@@ -1,0 +1,6 @@
+# Kaggle competition data is not redistributed
+data/*.csv
+results/submission.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

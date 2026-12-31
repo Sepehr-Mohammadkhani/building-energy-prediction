@@ -1,0 +1,7 @@
+model,random_split_rmse,held_out_year_rmse,mse_cut_vs_mean_pct
+Mean baseline,58.5,57.2,0.0
+k-nearest neighbors,47.1,45.2,37.6
+Decision tree,46.1,47.8,30.2
+Ridge regression,47.1,44.8,38.6
+XGBoost,39.5,43.4,42.4
+XGBoost + past energy use,,37.4,57.4
